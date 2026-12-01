@@ -1,8 +1,8 @@
 // Add new apps to this array to automatically display them on the Ghost Apps home page.
 const GHOST_APPS = [
   {
-    id: "clash-upgrade-alert",
-    name: "Clash Upgrade Alert",
+    id: "clash-upgrade-alerts",
+    name: "Clash Upgrade Alerts",
     tagline: "Track CoC upgrades, builder timers, wars & helper cycles with smart alerts.",
     icon: "assets/clash_app_icon.png",
     detailsUrl: "clash-upgrade-alert.html",
@@ -16,7 +16,6 @@ function renderHeader(activePage) {
   const links = [
     { id: "home", label: "Apps", href: "index.html" },
     { id: "testers", label: "Testers", href: "testers.html" },
-    { id: "privacy", label: "Privacy Policy", href: "privacy.html" },
     { id: "contact", label: "Contact", href: "contact.html" }
   ];
   header.innerHTML = `
@@ -41,10 +40,10 @@ function renderFooter() {
   if (!footer) return;
   footer.innerHTML = `
     <div class="container footer-inner">
-      <div>© 2026 <strong>Ghost_Apps</strong> — Ghost Apps Studio</div>
+      <div>© 2026 <strong>Ghost_Apps</strong></div>
       <div class="footer-links">
         <a href="testers.html">Testers</a>
-        <a href="privacy.html">Privacy Policy &amp; Disclaimer</a>
+        <a href="contact.html">Contact</a>
         <a href="mailto:bugs.suggestions.reports@gmail.com">bugs.suggestions.reports@gmail.com</a>
       </div>
     </div>
