@@ -24,7 +24,7 @@ function renderHeader(activePage) {
         <img src="assets/ghost_apps_logo.jpg" alt="Ghost Apps Logo" />
         <span>
           Ghost Apps
-          <span class="brand-sub">Developer: Ghost_Apps</span>
+          <span class="brand-sub">Developer: Ghost_</span>
         </span>
       </a>
       <button class="menu-toggle" aria-label="Toggle menu" onclick="document.getElementById('nav-links').classList.toggle('open')">☰</button>
@@ -40,7 +40,7 @@ function renderFooter() {
   if (!footer) return;
   footer.innerHTML = `
     <div class="container footer-inner">
-      <div>© 2026 <strong>Ghost_Apps</strong></div>
+      <div>© 2026 <strong>Ghost_</strong></div>
       <div class="footer-links">
         <a href="testers.html">Testers</a>
         <a href="contact.html">Contact</a>
@@ -74,7 +74,7 @@ function renderAppsGrid() {
   const comingSoonHtml = `
     <article class="app-card app-card-placeholder">
       <h3>More Apps Coming Soon</h3>
-      <p>New apps by Ghost_Apps will appear here.</p>
+      <p>New apps by Ghost_ will appear here.</p>
     </article>
   `;
 
