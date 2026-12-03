@@ -1,44 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ghost Apps — Official Apps by Ghost_</title>
-  <meta name="description" content="Official website for Ghost Apps by developer Ghost_. Explore Clash Upgrade Alerts, join closed testing, and contact the developer." />
-  <link rel="icon" type="image/jpeg" href="assets/ghost_apps_logo.jpg" />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ghost Apps — Indie Android Apps</title>
+  <meta name="description" content="A showcase of independent Android apps and tools built with a focus on utility, privacy and a clean user experience.">
+  <link rel="icon" type="image/jpeg" href="assets/ghost_apps_logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-  <header id="site-header" class="site-header"></header>
+<body class="home-page">
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="index.html">
+        <img src="assets/ghost_apps_logo.jpg" alt="Ghost Apps logo">
+        <span class="brand-name">Ghost Apps</span>
+        <span class="brand-divider"></span>
+        <span class="brand-caption">Indie Developer</span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="active" href="index.html">Home</a>
+        <a href="#apps">Apps</a>
+        <a href="#about">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="theme-mark" href="#top" aria-label="Back to top">☼</a>
+    </div>
+  </header>
 
-  <main class="container">
+  <main id="top">
     <section class="hero">
-      <div class="hero-brand">
-        <img src="assets/ghost_apps_logo.jpg" alt="Ghost Apps Logo" class="hero-logo" />
-        <div>
-          <span class="badge">Developer: Ghost_</span>
-          <h1>Ghost Apps</h1>
-          <p>Privacy-first Android utility &amp; companion apps built by <strong>Ghost_</strong>. Click any app icon to explore its features, or install directly from Google Play.</p>
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow">INDEPENDENT SOFTWARE · MADE WITH PURPOSE</p>
+        <h1>Indie Apps for a<br><span>Better Digital Life</span></h1>
+        <p class="hero-copy">A showcase of Android apps and tools built with a focus on utility, privacy, and a clean user experience.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#apps"><span class="button-icon">▦</span> Explore Apps <span class="arrow">→</span></a>
+          <a class="button button-outline" href="#about"><span class="info-icon">i</span> About Me</a>
         </div>
       </div>
+      <div class="hero-bottom-fade"></div>
     </section>
 
-    <section>
-      <div class="section-header">
-        <h2>Our Apps</h2>
-        <span>Tap an app icon for details &amp; screenshots</span>
+    <section class="values-strip" aria-label="Development principles">
+      <div class="value-item"><span class="value-icon">ϟ</span><div><strong>Useful &amp; Practical</strong><small>Solve real-world needs</small></div></div>
+      <div class="value-item"><span class="value-icon shield">◇</span><div><strong>Privacy Focused</strong><small>No unnecessary tracking</small></div></div>
+      <div class="value-item"><span class="value-icon layers">▱</span><div><strong>Lightweight</strong><small>Runs smoothly on most devices</small></div></div>
+      <div class="value-item"><span class="value-icon sparkle">✧</span><div><strong>Clean &amp; Simple</strong><small>Easy to use and distraction free</small></div></div>
+    </section>
+
+    <section id="apps" class="apps-section page-width">
+      <div class="section-heading">
+        <span class="heading-rule"></span>
+        <div><h2>Our Apps</h2><p>A collection of simple, useful and privacy-focused apps.</p></div>
+        <span class="heading-rule"></span>
       </div>
       <div id="apps-grid" class="apps-grid"></div>
     </section>
+
+    <section id="about" class="about-section page-width">
+      <div class="about-kicker">ABOUT THE DEVELOPER</div>
+      <div class="about-content">
+        <div><h2>Built independently.<br><span>Designed around people.</span></h2></div>
+        <p>Ghost Apps is an independent app showcase by Ghost_. It brings together practical Android apps and tools across different categories. Each project is built to solve a clear problem, keep the experience simple, and respect the user's time and privacy.</p>
+      </div>
+    </section>
   </main>
 
-  <footer id="site-footer" class="site-footer"></footer>
-
+  <footer class="site-footer">
+    <div class="footer-inner page-width">
+      <a class="footer-brand" href="index.html"><img src="assets/ghost_apps_logo.jpg" alt=""> <strong>Ghost Apps</strong></a>
+      <span class="footer-note">Indie Android Apps</span>
+      <nav><a href="privacy.html">Privacy</a><a href="testers.html">Testers</a><a href="contact.html">Contact</a></nav>
+    </div>
+  </footer>
   <script src="apps.js"></script>
-  <script>
-    renderHeader("home");
-    renderAppsGrid();
-    renderFooter();
-  </script>
 </body>
 </html>

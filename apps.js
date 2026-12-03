@@ -1,82 +1,58 @@
-// Add new apps to this array to automatically display them on the Ghost Apps home page.
+// Add an app object here when a new release is ready to be showcased.
 const GHOST_APPS = [
   {
     id: "clash-upgrade-alerts",
     name: "Clash Upgrade Alerts",
-    tagline: "Track CoC upgrades, builder timers, wars & helper cycles with smart alerts.",
+    category: "Game Utility",
+    description: "Track upgrades, timers and key events with smart alerts.",
     icon: "assets/clash_app_icon.png",
     detailsUrl: "clash-upgrade-alert.html",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.ghost.clashupgradealerts"
   }
 ];
 
-function renderHeader(activePage) {
-  const header = document.getElementById("site-header");
-  if (!header) return;
-  const links = [
-    { id: "home", label: "Apps", href: "index.html" },
-    { id: "testers", label: "Testers", href: "testers.html" },
-    { id: "contact", label: "Contact", href: "contact.html" }
-  ];
-  header.innerHTML = `
-    <div class="container nav-inner">
-      <a href="index.html" class="brand">
-        <img src="assets/ghost_apps_logo.jpg" alt="Ghost Apps Logo" />
-        <span>
-          Ghost Apps
-          <span class="brand-sub">Developer: Ghost_</span>
-        </span>
-      </a>
-      <button class="menu-toggle" aria-label="Toggle menu" onclick="document.getElementById('nav-links').classList.toggle('open')">☰</button>
-      <nav id="nav-links" class="nav-links">
-        ${links.map(l => `<a href="${l.href}" class="${activePage === l.id ? "active" : ""}">${l.label}</a>`).join("")}
-      </nav>
-    </div>
-  `;
-}
-
-function renderFooter() {
-  const footer = document.getElementById("site-footer");
-  if (!footer) return;
-  footer.innerHTML = `
-    <div class="container footer-inner">
-      <div>© 2026 <strong>Ghost_</strong></div>
-      <div class="footer-links">
-        <a href="testers.html">Testers</a>
-        <a href="contact.html">Contact</a>
-        <a href="mailto:bugs.suggestions.reports@gmail.com">bugs.suggestions.reports@gmail.com</a>
-      </div>
-    </div>
-  `;
-}
-
-function renderAppsGrid() {
-  const grid = document.getElementById("apps-grid");
-  if (!grid) return;
-  const cardsHtml = GHOST_APPS.map(app => `
+function appCard(app) {
+  return `
     <article class="app-card">
-      <a href="${app.detailsUrl}" class="app-icon-link" title="View ${app.name} details">
-        <img src="${app.icon}" alt="${app.name} Icon" class="app-icon" />
-      </a>
-      <h3><a href="${app.detailsUrl}">${app.name}</a></h3>
-      <p>${app.tagline}</p>
-      <div class="card-actions">
-        <a href="${app.playStoreUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-play">
-          ▶ Get on Google Play
+      <div class="app-card-top">
+        <a class="app-icon-link" href="${app.detailsUrl}" aria-label="View ${app.name} details">
+          <img class="app-icon" src="${app.icon}" alt="${app.name} app icon">
         </a>
-        <a href="${app.detailsUrl}" class="btn btn-secondary">
-          App Details
-        </a>
+        <div class="app-card-heading">
+          <h3>${app.name}</h3>
+          <span class="app-category">${app.category}</span>
+        </div>
       </div>
-    </article>
-  `).join("");
+      <p class="app-description">${app.description}</p>
+      <div class="app-card-actions">
+        <a class="button button-card-outline" href="${app.detailsUrl}">View Details</a>
+        <a class="button button-card-primary" href="${app.playStoreUrl}" target="_blank" rel="noopener noreferrer"><span class="play-triangle">▶</span> Google Play</a>
+      </div>
+    </article>`;
+}
 
-  const comingSoonHtml = `
-    <article class="app-card app-card-placeholder">
-      <h3>More Apps Coming Soon</h3>
-      <p>New apps by Ghost_ will appear here.</p>
-    </article>
-  `;
+function emptyCard() {
+  return `
+    <article class="app-card app-card-empty" aria-label="Future app placeholder">
+      <span class="empty-plus">+</span>
+      <span class="empty-label">Coming Soon</span>
+    </article>`;
+}
 
-  grid.innerHTML = cardsHtml + comingSoonHtml;
+const grid = document.getElementById("apps-grid");
+if (grid) {
+  grid.innerHTML = GHOST_APPS.map(appCard).join("") + emptyCard() + emptyCard() + emptyCard();
+}
+
+const menuButton = document.querySelector(".menu-toggle");
+const nav = document.querySelector(".nav-links");
+if (menuButton && nav) {
+  menuButton.addEventListener("click", () => {
+    const open = nav.classList.toggle("open");
+    menuButton.setAttribute("aria-expanded", String(open));
+  });
+  nav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+    nav.classList.remove("open");
+    menuButton.setAttribute("aria-expanded", "false");
+  }));
 }
