@@ -43,16 +43,3 @@ const grid = document.getElementById("apps-grid");
 if (grid) {
   grid.innerHTML = GHOST_APPS.map(appCard).join("") + emptyCard() + emptyCard() + emptyCard();
 }
-
-const menuButton = document.querySelector(".menu-toggle");
-const nav = document.querySelector(".nav-links");
-if (menuButton && nav) {
-  menuButton.addEventListener("click", () => {
-    const open = nav.classList.toggle("open");
-    menuButton.setAttribute("aria-expanded", String(open));
-  });
-  nav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
-    nav.classList.remove("open");
-    menuButton.setAttribute("aria-expanded", "false");
-  }));
-}
