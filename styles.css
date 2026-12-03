@@ -468,3 +468,30 @@ body:not(.home-page) { background: #eef6f8; min-height: 100vh; }
   .wood-page .site-header{padding:10px 10px 0}
   .wood-page .nav-shell{width:100%;margin:0 auto}
 }
+
+
+/* Asset visibility fix: explicit sizing and local artwork paths. */
+.brand-mark{
+  width:54px!important;height:54px!important;flex:0 0 54px!important;
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  padding:2px!important;box-sizing:border-box!important;
+  background:#080b0d!important;border-radius:12px!important;overflow:hidden!important;
+}
+.brand-mark img{
+  display:block!important;width:50px!important;height:50px!important;
+  max-width:none!important;max-height:none!important;object-fit:contain!important;
+  opacity:1!important;visibility:visible!important;
+}
+.app-icon-link{display:block!important;width:86px;height:86px;flex:0 0 86px}
+.app-icon{display:block!important;width:100%!important;height:100%!important;object-fit:contain!important;opacity:1!important;visibility:visible!important}
+.clash-visual{display:block!important;min-height:120px;background:#1b1009}
+.clash-visual img{
+  display:block!important;width:100%!important;height:auto!important;
+  max-height:none!important;min-height:120px;object-fit:contain!important;
+  opacity:1!important;visibility:visible!important;
+}
+.detail-app>img{display:block!important;opacity:1!important;visibility:visible!important}
+@media(max-width:720px){
+  .brand-mark{width:48px!important;height:48px!important;flex-basis:48px!important}
+  .brand-mark img{width:44px!important;height:44px!important}
+}

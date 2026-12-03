@@ -5,7 +5,7 @@ const GHOST_APPS = [
     name: "Clash Upgrade Alerts",
     category: "Game Utility",
     description: "Track upgrades, timers and key events with smart alerts.",
-    icon: "assets/clash_app_icon.png",
+    icon: "./assets/clash_app_icon.png?v=3",
     detailsUrl: "clash-upgrade-alert.html",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.ghost.clashupgradealerts"
   }
