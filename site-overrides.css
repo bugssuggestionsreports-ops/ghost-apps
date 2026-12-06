@@ -48,3 +48,6 @@
 .guide-content p{margin:0}
 .feature-guide-item summary:focus-visible{outline:2px solid #ffd18c;outline-offset:-3px;border-radius:10px}
 @media(max-width:720px){.feature-guide-item summary{min-height:54px;padding:9px 12px;gap:10px}.guide-content{padding:12px 14px 15px 53px}.guide-number{flex-basis:29px;width:29px;height:29px}}
+
+/* Calendar & Tasks listing status */
+.app-coming-soon{display:flex;align-items:center;justify-content:center;min-height:40px;padding:0 8px;border:1px solid #e3e9e4;border-radius:999px;background:#f3f6f3;color:#627066;font-size:.75rem;font-weight:700;text-align:center}

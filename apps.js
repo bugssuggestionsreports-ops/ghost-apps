@@ -9,6 +9,15 @@ const GHOST_APPS = [
     detailsUrl: "clash-upgrade-alert.html",
     privacyPolicyUrl: "privacy/clash-upgrade-alerts.html",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.ghost.clashupgradealerts"
+  },
+  {
+    id: "calendar-and-tasks",
+    name: "Calendar & Tasks",
+    category: "Productivity",
+    description: "Organize events, tasks and reminders with calendar views, widgets and optional Google Drive backup.",
+    icon: "./assets/calendar-tasks-icon.webp",
+    detailsUrl: "calendar-and-tasks.html",
+    status: "Version 1.0 · Android"
   }
 ];
 
@@ -27,7 +36,7 @@ function appCard(app) {
       <p class="app-description">${app.description}</p>
       <div class="app-card-actions">
         <a class="button button-card-outline" href="${app.detailsUrl}">View Details</a>
-        <a class="button button-card-primary" href="${app.playStoreUrl}" target="_blank" rel="noopener noreferrer"><span class="play-triangle">▶</span> Google Play</a>
+        ${app.playStoreUrl ? `<a class="button button-card-primary" href="${app.playStoreUrl}" target="_blank" rel="noopener noreferrer"><span class="play-triangle">▶</span> Google Play</a>` : `<span class="app-coming-soon">${app.status || "Coming soon"}</span>`}
       </div>
     </article>`;
 }
