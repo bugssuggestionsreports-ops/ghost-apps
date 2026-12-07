@@ -55,3 +55,14 @@
 @media(max-width:720px){.calendar-start-actions,.calendar-legal-actions{flex-direction:column;align-items:stretch}.calendar-start-actions .button,.calendar-legal-actions .button{justify-content:center}}
 
 .calendar-legal-body{color:#514b42;line-height:1.75}.calendar-legal-body h2{margin:26px 0 8px;color:#26372b;font-size:1.2rem}.calendar-legal-body p{margin:0 0 13px}.calendar-legal-body a{color:#a65b20}
+
+/* Calendar & Tasks screenshot gallery */
+.calendar-screenshot-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.calendar-screenshot-grid a{display:flex;flex-direction:column;gap:9px;padding:10px;border:1px solid #eadcc8;border-radius:16px;background:rgba(255,252,245,.94);color:#352b1d;text-decoration:none;font-weight:750}
+.calendar-screenshot-grid img{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;object-position:top;border-radius:10px;background:#f5ead8}
+.calendar-screenshot-grid a span{padding:0 4px 3px}
+@media(max-width:760px){.calendar-screenshot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.calendar-screenshot-grid{gap:10px}.calendar-screenshot-grid a{padding:7px;font-size:.88rem}}
+.calendar-testing-panel{scroll-margin-top:90px}
+.calendar-testing-panel .step-box{margin-top:20px}
+.calendar-testing-panel .step-number{color:#b77a28;font-weight:850;letter-spacing:.12em}

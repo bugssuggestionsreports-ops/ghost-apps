@@ -17,7 +17,7 @@ const GHOST_APPS = [
     description: "Organize events, tasks and reminders with calendar views, widgets and optional Google Drive backup.",
     icon: "./assets/calendar-tasks-icon.webp",
     detailsUrl: "calendar-and-tasks.html",
-    status: "Version 1.0 · Android"
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.ghost.calendarandtasks"
   }
 ];
 
