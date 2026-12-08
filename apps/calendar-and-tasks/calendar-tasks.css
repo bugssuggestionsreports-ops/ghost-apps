@@ -84,3 +84,13 @@
 .testing-app-downloads{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
 @media(max-width:720px){.calendar-hero-actions{flex-direction:column;align-items:stretch}.calendar-hero-actions .button{width:100%}.calendar-start-actions-compact{flex-direction:row;align-items:center}.calendar-start-actions-compact .calendar-testing-button{margin-left:auto}.calendar-testing-brand img{width:68px;height:68px}.calendar-testing-steps .step-box{padding:18px}}
 @media(max-width:420px){.calendar-start-actions-compact{gap:8px}.calendar-start-actions-compact .button{padding:10px 12px;font-size:.82rem}.testing-app-downloads{flex-direction:column;align-items:stretch}}
+
+
+/* Calendar & Tasks closed-testing steps: keep copy left and actions at the far right */
+.calendar-testing-steps .calendar-testing-step-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(210px,auto);align-items:center;column-gap:clamp(32px,6vw,76px);row-gap:14px}
+.calendar-testing-step-copy{min-width:0;max-width:680px}
+.calendar-testing-step-copy h2{margin:0 0 10px}
+.calendar-testing-step-copy p:last-child{margin-bottom:0}
+.calendar-testing-step-action{display:flex;justify-content:flex-end;align-items:center;min-width:0}
+.calendar-testing-step-action .button{white-space:nowrap;text-align:center}
+@media(max-width:620px){.calendar-testing-steps .calendar-testing-step-row{grid-template-columns:minmax(0,1fr);row-gap:16px}.calendar-testing-step-action{justify-content:flex-end}.calendar-testing-step-action .button{max-width:100%;white-space:normal}}
