@@ -6,8 +6,8 @@ const GHOST_APPS = [
     category: "Game Utility",
     description: "Track upgrades, timers and key events with smart alerts.",
     icon: "./apps/clash-upgrade-alerts/assets/clash_app_icon.png?v=3",
-    detailsUrl: "./apps/clash-upgrade-alerts/index.html",
-    privacyPolicyUrl: "./apps/clash-upgrade-alerts/privacy/privacy-policy.html",
+    detailsUrl: "./apps/clash-upgrade-alerts/",
+    privacyPolicyUrl: "./apps/clash-upgrade-alerts/privacy/privacy-policy/",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.ghost.clashupgradealerts"
   },
   {
@@ -16,7 +16,7 @@ const GHOST_APPS = [
     category: "Productivity",
     description: "Organize events, tasks and reminders with calendar views, widgets and optional Google Drive backup.",
     icon: "./apps/calendar-and-tasks/assets/calendar-tasks-icon.webp",
-    detailsUrl: "./apps/calendar-and-tasks/index.html",
+    detailsUrl: "./apps/calendar-and-tasks/",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.ghost.calendarandtasks"
   }
 ];
