@@ -507,3 +507,63 @@ body:not(.home-page) { background: #eef6f8; min-height: 100vh; }
 .terms-action-button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:9px;font-weight:800;text-decoration:none;letter-spacing:.01em;color:#2a180b;border:1px solid #f4d49e;background:linear-gradient(180deg,#ffe0a6 0%,#dba45d 48%,#a96a31 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.75),inset 0 -2px 0 rgba(92,46,14,.38),0 5px 12px rgba(0,0,0,.3);transition:transform .18s,filter .18s}
 .terms-action-button:hover{transform:translateY(-2px);filter:brightness(1.08)}
 @media(max-width:520px){.terms-action-row{align-items:stretch}.terms-action-button{width:100%}}
+
+/* Consistent Google Play green buttons across Ghost Apps */
+.button-card-primary, .calendar-play-button, .wood-page .clash-actions a[href*="play.google.com"] {
+  background: linear-gradient(135deg, #21a65b 0%, #087b3c 100%) !important;
+  border-color: #087b3c !important; color: #fff !important;
+  box-shadow: 0 6px 16px rgba(8,123,60,.24) !important;
+}
+.button-card-primary:hover, .calendar-play-button:hover, .wood-page .clash-actions a[href*="play.google.com"]:hover {
+  background: linear-gradient(135deg, #15964e 0%, #066b34 100%) !important;
+}
+
+/* Consistent Google Play green buttons across Ghost Apps */
+.button-card-primary, .calendar-play-button, .wood-page .clash-actions a[href*="play.google.com"] {
+  background: linear-gradient(135deg, #21a65b 0%, #087b3c 100%) !important;
+  border-color: #087b3c !important; color: #fff !important;
+  box-shadow: 0 6px 16px rgba(8,123,60,.24) !important;
+}
+.button-card-primary:hover, .calendar-play-button:hover, .wood-page .clash-actions a[href*="play.google.com"]:hover {
+  background: linear-gradient(135deg, #15964e 0%, #066b34 100%) !important;
+}
+
+/* Consistent Google Play green buttons across Ghost Apps */
+.button-card-primary, .calendar-play-button, .wood-page .clash-actions a[href*="play.google.com"] {
+  background: linear-gradient(135deg, #21a65b 0%, #087b3c 100%) !important;
+  border-color: #087b3c !important; color: #fff !important;
+  box-shadow: 0 6px 16px rgba(8,123,60,.24) !important;
+}
+.button-card-primary:hover, .calendar-play-button:hover, .wood-page .clash-actions a[href*="play.google.com"]:hover {
+  background: linear-gradient(135deg, #15964e 0%, #066b34 100%) !important;
+}
+
+/* Consistent Google Play green buttons across Ghost Apps */
+.button-card-primary, .calendar-play-button, .wood-page .clash-actions a[href*="play.google.com"] {
+  background: linear-gradient(135deg, #21a65b 0%, #087b3c 100%) !important;
+  border-color: #087b3c !important; color: #fff !important;
+  box-shadow: 0 6px 16px rgba(8,123,60,.24) !important;
+}
+.button-card-primary:hover, .calendar-play-button:hover, .wood-page .clash-actions a[href*="play.google.com"]:hover {
+  background: linear-gradient(135deg, #15964e 0%, #066b34 100%) !important;
+}
+
+/* Consistent Google Play green buttons across Ghost Apps */
+.button-card-primary, .calendar-play-button, .wood-page .clash-actions a[href*="play.google.com"] {
+  background: linear-gradient(135deg, #21a65b 0%, #087b3c 100%) !important;
+  border-color: #087b3c !important; color: #fff !important;
+  box-shadow: 0 6px 16px rgba(8,123,60,.24) !important;
+}
+.button-card-primary:hover, .calendar-play-button:hover, .wood-page .clash-actions a[href*="play.google.com"]:hover {
+  background: linear-gradient(135deg, #15964e 0%, #066b34 100%) !important;
+}
+
+/* Consistent Google Play green buttons across Ghost Apps */
+.button-card-primary, .calendar-play-button, .wood-page .clash-actions a[href*="play.google.com"] {
+  background: linear-gradient(135deg, #21a65b 0%, #087b3c 100%) !important;
+  border-color: #087b3c !important; color: #fff !important;
+  box-shadow: 0 6px 16px rgba(8,123,60,.24) !important;
+}
+.button-card-primary:hover, .calendar-play-button:hover, .wood-page .clash-actions a[href*="play.google.com"]:hover {
+  background: linear-gradient(135deg, #15964e 0%, #066b34 100%) !important;
+}
